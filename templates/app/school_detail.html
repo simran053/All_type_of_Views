@@ -1,0 +1,20 @@
+{% extends 'app/dummy.html' %}
+
+{% block title %}
+<title> Detail </title>
+{% endblock %}
+
+{% block body_block %}
+    <center>
+        <h1>Displaying the Detail Information of {{scobject.scname}}</h1>
+        <h1>School Principal is {{scobject.sprincipal}}</h1>
+        <h1>School Location is {{scobject.slocation}}</h1>
+        <hr>
+
+        {% for sto in scobject.students.all %}
+            <h2>Name of Student is {{sto.stname}}</h2>
+            <h2>Age of Student is {{sto.stage}}</h2>
+            <hr>
+        {% endfor %}
+    </center>
+{% endblock %}
